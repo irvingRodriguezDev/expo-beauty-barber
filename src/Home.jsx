@@ -16,6 +16,7 @@ import ComingSoon from "./components/Pages/CommingSoon";
 import AdminCreateEvent from "./components/Pages/AdminCreateEvent";
 import EventDetai from "./components/Pages/EventDetail";
 import RegisterVilleChristmas from "./components/Pages/RegisterVilleChristmas";
+import EventClosingBanner from "./components/Pages/EventClosingBanner";
 
 function Home() {
   return (
@@ -24,7 +25,7 @@ function Home() {
         {/* Grupo de rutas principal */}
         <Route path='/'>
           {/* URL: / (Página de inicio) */}
-          <Route index element={<RegisterVilleChristmas />} />
+          <Route index element={<EventClosingBanner />} />
 
           {/* URL: /evento/nombre-del-evento (Ignora el ?fbclid= automáticamente) */}
           {/* <Route path='evento/:slug' element={<EventDetai />} /> */}
@@ -36,8 +37,8 @@ function Home() {
           <Route path='ticket/:code' element={<TicketView />} />
 
           {/* URLs de administración */}
-          <Route path='admin/check-in' element={<ScannerView />} />
-          <Route path='admin/create-event' element={<AdminCreateEvent />} />
+          {/* <Route path='admin/check-in' element={<ScannerView />} />
+          <Route path='admin/create-event' element={<AdminCreateEvent />} /> */}
         </Route>
 
         {/* Ruta 404 general para cualquier URL no registrada */}
